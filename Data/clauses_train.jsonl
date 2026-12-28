@@ -1,0 +1,48 @@
+{"clause": "The company may change the price at any time without notice.", "risk": "High", "reason": "The price can rise without the customer agreeing."}
+{"clause": "The customer must pay the full contract value if they cancel for any reason.", "risk": "High", "reason": "Cancelling costs the full contract value."}
+{"clause": "The provider is not responsible for any loss, even if caused by its own negligence.", "risk": "High", "reason": "The provider avoids responsibility for its own mistakes."}
+{"clause": "All intellectual property created by the freelancer, including past work, belongs to the company.", "risk": "High", "reason": "The freelancer loses rights even to past work."}
+{"clause": "The deposit will not be returned under any circumstances.", "risk": "High", "reason": "The deposit is lost even if the other side fails."}
+{"clause": "The landlord may enter the apartment at any time without informing the tenant.", "risk": "High", "reason": "The tenant has no privacy or notice."}
+{"clause": "The employee may not work for any company in the same field for five years after leaving.", "risk": "High", "reason": "The work ban is very long and broad."}
+{"clause": "A penalty of 10% per day applies to any late payment.", "risk": "High", "reason": "The daily penalty grows very quickly."}
+{"clause": "The provider may share customer data with any third party.", "risk": "High", "reason": "Customer data can be shared without limits."}
+{"clause": "The company may end the contract immediately and keep all payments received.", "risk": "High", "reason": "The customer can lose both the service and the money."}
+{"clause": "The borrower accepts unlimited personal liability for all company debts.", "risk": "High", "reason": "Personal liability has no limit."}
+{"clause": "The supplier may replace the product with a different one without the buyer's approval.", "risk": "High", "reason": "The buyer may receive something they did not order."}
+{"clause": "The customer gives up the right to take any dispute to court.", "risk": "High", "reason": "The customer loses a basic legal right."}
+{"clause": "The contract cannot be cancelled by the customer for the first ten years.", "risk": "High", "reason": "The customer is locked in for ten years."}
+{"clause": "The contractor must pay for all damages, including those caused by the client.", "risk": "High", "reason": "The contractor pays for the other side's mistakes."}
+{"clause": "The company can change any term of this agreement without telling the user.", "risk": "High", "reason": "Terms can change without the user knowing."}
+{"clause": "The contract renews automatically every year unless cancelled 60 days before the end date.", "risk": "Medium", "reason": "The renewal can be missed if the date is forgotten."}
+{"clause": "A late fee of 3% per month applies after 15 days.", "risk": "Medium", "reason": "The fee is noticeable but there is a grace period."}
+{"clause": "The provider's liability is limited to the fees paid in the last six months.", "risk": "Medium", "reason": "Compensation is limited but still exists."}
+{"clause": "The customer pays 50% of the price before work begins.", "risk": "Medium", "reason": "Half of the money is paid before any result."}
+{"clause": "The delivery date may be extended by up to four weeks.", "risk": "Medium", "reason": "The project may finish later than planned."}
+{"clause": "The employee may not contact company clients for one year after leaving.", "risk": "Medium", "reason": "The limit is real but has a clear end."}
+{"clause": "The rent may increase by up to 10% each year.", "risk": "Medium", "reason": "The cost can rise but there is a maximum."}
+{"clause": "Cancelling early costs one month of fees.", "risk": "Medium", "reason": "There is a cost for leaving, but it is limited."}
+{"clause": "Extra work is charged by the hour at the provider's normal rate.", "risk": "Medium", "reason": "The final cost may be higher than expected."}
+{"clause": "The provider may use subcontractors after informing the client.", "risk": "Medium", "reason": "Other people may do the work, but the client is informed."}
+{"clause": "Support is available only on working days between 9 am and 3 pm.", "risk": "Medium", "reason": "Problems outside these hours will wait."}
+{"clause": "The price may be updated once a year with 30 days of notice.", "risk": "Medium", "reason": "The price can change, but with notice."}
+{"clause": "Refunds are given as store credit only.", "risk": "Medium", "reason": "The customer does not get cash back."}
+{"clause": "The client must review each delivery within three days or it is considered accepted.", "risk": "Medium", "reason": "The review time is short."}
+{"clause": "The insurance does not cover damage caused by floods.", "risk": "Medium", "reason": "One important case is not covered."}
+{"clause": "The minimum contract period is 12 months.", "risk": "Medium", "reason": "The customer is committed for a year."}
+{"clause": "Either party may end the contract with 30 days of written notice.", "risk": "Low", "reason": "Both sides have the same fair right to leave."}
+{"clause": "The price is fixed for the full length of the project.", "risk": "Low", "reason": "The cost is clear and cannot change."}
+{"clause": "The client owns all final work after the last payment.", "risk": "Low", "reason": "Ownership is clear and fair."}
+{"clause": "The provider will fix any bugs for free for six months after delivery.", "risk": "Low", "reason": "The client is protected after delivery."}
+{"clause": "Both parties agree to keep shared information confidential for two years.", "risk": "Low", "reason": "The duty is equal and limited in time."}
+{"clause": "The deposit is returned within 14 days if the order is cancelled before work starts.", "risk": "Low", "reason": "The money is protected before work begins."}
+{"clause": "Changes to this agreement need written approval from both parties.", "risk": "Low", "reason": "Nothing can change without both sides agreeing."}
+{"clause": "Payment is due 30 days after the invoice is received.", "risk": "Low", "reason": "This is a normal payment period."}
+{"clause": "The landlord must give 48 hours of notice before visiting the apartment.", "risk": "Low", "reason": "The tenant gets fair notice."}
+{"clause": "The seller accepts returns within 30 days with a full refund.", "risk": "Low", "reason": "The buyer can get the money back."}
+{"clause": "Customer data is used only to provide the service and is deleted when the contract ends.", "risk": "Low", "reason": "Data use is limited and clear."}
+{"clause": "The employee receives 21 days of paid leave each year.", "risk": "Low", "reason": "This is a clear benefit for the employee."}
+{"clause": "The provider will send a progress report every two weeks.", "risk": "Low", "reason": "The client can follow the work."}
+{"clause": "The parties will first try to solve any dispute through mediation.", "risk": "Low", "reason": "Mediation is a fair first step."}
+{"clause": "The landlord pays for structural repairs to the building.", "risk": "Low", "reason": "The cost is on the correct side."}
+{"clause": "The client pays each part only after approving the related milestone.", "risk": "Low", "reason": "Payment follows approved work."}

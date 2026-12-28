@@ -1,0 +1,12 @@
+{"clause": "The seller gives no guarantee that the goods work, and no returns are accepted.", "risk": "High", "reason": "The buyer has no protection from faulty goods."}
+{"clause": "Unpaid invoices allow the provider to delete all client data immediately.", "risk": "High", "reason": "A late payment can destroy the client's data."}
+{"clause": "The tenant must pay for all building repairs, including structural damage.", "risk": "High", "reason": "The tenant covers costs that are normally the landlord's."}
+{"clause": "The artist transfers all rights forever without further payment.", "risk": "High", "reason": "The artist gives up all rights permanently."}
+{"clause": "The buyer pays the shipping cost for returned items.", "risk": "Medium", "reason": "Returning items has an extra cost."}
+{"clause": "Disputes must be settled by arbitration in the provider's city.", "risk": "Medium", "reason": "The process may be less convenient for the other side."}
+{"clause": "The provider may pause the service if payment is 20 days late.", "risk": "Medium", "reason": "The service can stop, but only after a clear delay."}
+{"clause": "The company may use the client's name in its marketing.", "risk": "Medium", "reason": "The client's name is used without asking each time."}
+{"clause": "The product has a two year guarantee against factory defects.", "risk": "Low", "reason": "The buyer is protected for a clear period."}
+{"clause": "The provider will keep a daily backup of all client files.", "risk": "Low", "reason": "The client's files are protected."}
+{"clause": "The contract lists all fees, and no other fees can be added.", "risk": "Low", "reason": "There are no hidden costs."}
+{"clause": "The trial period is free and can be cancelled at any time.", "risk": "Low", "reason": "The customer can leave without cost."}
