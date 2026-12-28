@@ -1,4 +1,4 @@
-# 🚀 [Tips Hindawi](https://www.tipshindawi.com/) Challenge (December) 2026
+# 🚀 [Tips Hindawi](https://www.tipshindawi.com/) Challenge (November-December) 2026
 
 > 🏆 This repository is my official submission for the [ **Tips Hindawi** ](https://www.tipshindawi.com/) **Challenge (June–July) 2026**.
 
@@ -9,7 +9,7 @@
 | Full Name        | Ahmed Zakaria (ID: 400), Abdelgalil Mohamed (ID: 401) |
 | Project Name     | AI Document Intelligence System      |
 | GitHub Username  | _add your GitHub username_           |
-| Challenge Batch  | December 2026                       |
+| Challenge Batch  | November-December 2026                       |
 | Training Program | Large Language Models (LLMs) Program |
 | Organization     | [**Edrak for Ai**](https://edrak4ai.com/en)                         |
 
@@ -162,7 +162,7 @@ The main notebook includes 10 test questions with known answers. Three of them h
 
 # 📚 About the Challenge
 
-This project was developed as part of the [**Tips Hindawi**](https://www.tipshindawi.com/) **Challenge (June–July) 2026**.
+This project was developed as part of the [**Tips Hindawi**](https://www.tipshindawi.com/) **Challenge (November-December) 2026**.
 
 [Tips Hindawi](https://www.tipshindawi.com/) is the internships department of [**Edrak for Ai**](https://edrak4ai.com/en), and the challenge encourages participants to build real-world projects, apply practical skills, and showcase their work through GitHub.
 
