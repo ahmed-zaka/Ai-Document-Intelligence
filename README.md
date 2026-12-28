@@ -1,6 +1,6 @@
 # 🚀 [Tips Hindawi](https://www.tipshindawi.com/) Challenge (November-December) 2026
 
-> 🏆 This repository is my official submission for the [ **Tips Hindawi** ](https://www.tipshindawi.com/) **Challenge (June–July) 2026**.
+> 🏆 This repository is my official submission for the [ **Tips Hindawi** ](https://www.tipshindawi.com/) **Challenge (November-December) 2026**.
 
 ## 👤 Participant
 
